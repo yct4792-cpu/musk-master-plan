@@ -1,0 +1,724 @@
+{
+ "subject": "Musk Master-Plan Tracker – 24 Dec 2026 – #5: SpaceX stock rises after the double catch, and SpaceX admits it slowed Starlink in Ukraine",
+ "headline": "SpaceX stock rises after the double catch, and SpaceX admits it slowed Starlink in Ukraine",
+ "edition_label": "#5 · Thu 24 Dec 2026 · 8:00 am SGT",
+ "number": 5,
+ "date": "2026-12-24",
+ "id": "2026-12-24",
+ "counts": {
+  "achieved": 9,
+  "live": 8,
+  "progress": 9,
+  "delayed": 8,
+  "abandoned": 7
+ },
+ "changed": [
+  "<b>No status changes today.</b> It was a quieter day before Christmas.",
+  "<b>Details updated:</b> Starlink internet (the Ukraine slowdown) and Starship (the first Florida booster is on the pad)."
+ ],
+ "thirty": [
+  "<b>Ukraine:</b> SpaceX said for the first time that it has limited Starlink in Ukraine since mid-October, after finding \"extensive\" unauthorized drone use. It says it has briefed Congress.",
+  "<b>Stock:</b> SPCX rose 3.0% to $154.91 on 23 Dec, a day after the double catch. It was up about 5% during the day. TSLA rose 0.5% to $394.02.",
+  "<b>Falcon 9 Starlink launch:</b> the first one since 30 Oct was stopped 27 seconds before liftoff on 23 Dec because an aircraft was nearby. A later try the same afternoon was planned.",
+  "<b>Starship heads east:</b> the first Florida Super Heavy booster has been on Pad 39A at Kennedy since 17 Dec for ground tests.",
+  "<b>Score unchanged:</b> 17 of 41 plans are done or live. Grok 4.8 is still not out."
+ ],
+ "story": {
+  "title": "Starlink's two jobs",
+  "subtitle": "Home internet, and also a tool of war. Why that keeps causing trouble.",
+  "paras": [
+   "Starlink is Musk's money engine: 13.6 million customers, paying for Starship. But the same small dish that brings internet to a farm can also steer a <b>drone</b> on a battlefield. That makes SpaceX, a private company, a player in wars.",
+   "<b>What SpaceX said (23 Dec):</b> since mid-October it has limited how fast a Starlink dish in Ukraine can be <b>moving</b> and still work: about 80 mph (130 km/h) by default. Drones fly fast, so this cuts off drone use. SpaceX says it found \"extensive\" unauthorized drone use, much of it through shop-bought <b>Starlink Mini</b> dishes rather than military ones. The limit has since been lifted in most areas, but stays in Russian-held parts of Ukraine.",
+   "<b>The two sides:</b> Ukrainian officials say the limits hurt their fight against Russia. Musk says Ukraine's military broke Starlink's terms by using it for attack drones. SpaceX says it briefed both houses of Congress.",
+   "<b>Not the first time:</b> in 2023 Musk confirmed he had refused, in 2022, to switch on Starlink near Crimea for a Ukrainian attack. In November 2026 the Washington Post reported Iran had used Starlink against US forces, which SpaceX strongly denies (see the Protection zone).",
+   "<b>Why it matters to the other plans:</b> Starlink's growth depends on governments. It needs regulators to approve the EchoStar radio spectrum for <b>Starlink Mobile</b>, it is fighting over the <b>BEAD</b> rural internet money, and it sells a military version, Starshield. In January, Democrats, some of whom are already criticising SpaceX over Ukraine, take control of powerful committees in Congress, so expect more questions.",
+   "<b>The market:</b> investors focused on the rocket. SPCX rose 3% on 23 Dec, a day after falling on the double-catch day itself."
+  ]
+ },
+ "news": [
+  {
+   "company": "SPACEX",
+   "text": "<b>Starlink in Ukraine (23 Dec):</b> SpaceX confirmed it has limited Starlink in Ukraine since mid-October after finding extensive unauthorized drone use, much of it on retail Starlink Mini dishes. The limit stays in Russian-held areas. SpaceX says it briefed both houses of Congress.",
+   "urls": [
+    "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+    "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/"
+   ]
+  },
+  {
+   "company": "SPACEX",
+   "text": "<b>Shares rise (23 Dec):</b> SPCX closed at $154.91, up 3.0%, as investors reacted to the double catch. It was up about 5% during the day. TSLA closed at $394.02 (+0.5%).",
+   "urls": [
+    "https://finance.yahoo.com/quote/SPCX/",
+    "https://www.fool.com/investing/2026/12/23/why-spacex-shares-popped-higher-today/"
+   ]
+  },
+  {
+   "company": "SPACEX",
+   "text": "<b>Falcon 9 Starlink launch held (23 Dec):</b> the first dedicated Falcon 9 Starlink launch since 30 Oct (27 satellites, from California) was stopped 27 seconds before liftoff because an aircraft was nearby. SpaceX planned a second try later that afternoon; the result was not yet confirmed when this was written.",
+   "urls": [
+    "https://www.ksby.com/news/launch-tracker/spacex-falcon-9-launch-scheduled-wednesday-from-vandenberg-space-force-base",
+    "https://teslanorth.com/2026/12/23/spacex-falcon-9-starlink-launch-december-23-2026/"
+   ]
+  },
+  {
+   "company": "SPACEX",
+   "text": "<b>Starship in Florida (17 Dec):</b> Super Heavy Booster 24 rolled to Pad 39A at Kennedy Space Center, the first Starship booster at a pad outside Texas. It went without engines, for tests of the pad's fuel systems.",
+   "urls": [
+    "https://nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+    "https://newspaceeconomy.ca/2026/12/18/spacex-super-heavy-booster-24-pad-39a-florida/"
+   ]
+  }
+ ],
+ "scoreboard_note": "<b>Takeaway:</b> no status changes. It was a quieter day; the Ukraine news affects Starlink's politics, not its status.",
+ "promise_note": "<b>Takeaway:</b> \"Elon time\" averages about 6 years late. Rockets and trucks, which are engineering problems he controls, do arrive eventually. Self-driving and brain implants, which depend on AI breakthroughs and regulators, slip the most.",
+ "companies": [
+  {
+   "name": "Tesla",
+   "count": 13,
+   "intro": "From car maker to \"robots and energy\". The 2006 plan was: build an expensive sports car, then a cheaper car, then a mass-market car. That worked. Plans 2 to 4 add robotaxis, the Optimus robot and \"sustainable abundance\". His 2025 pay deal is tied to those goals.",
+   "plans": [
+    {
+     "status": "achieved",
+     "name": "Master Plan 1: sports car to mass-market EV",
+     "text": "Roadster (2008), Model S (2012), Model 3 (2017), then Model Y. Sales peaked at 1.81M cars in 2023 and fell to 1.64M in 2025.",
+     "urls": [
+      "https://techcrunch.com/2026/01/02/tesla-annual-sales-decline-9-as-its-overtaken-by-byd-as-global-ev-leader"
+     ]
+    },
+    {
+     "status": "achieved",
+     "name": "Cybertruck",
+     "text": "Promised for 2021. Deliveries began Nov 2023. On 6 Nov 2026 Musk said Texas production will wind down around mid-2027 to make room for the Cybercab.",
+     "urls": [
+      "https://www.cnbc.com/2026/11/06/tesla-cybertruck-texas-musk.html"
+     ]
+    },
+    {
+     "status": "achieved",
+     "name": "Semi truck in volume",
+     "text": "Nevada plant opened Sept 2026, built for 50,000 trucks a year. That is 7 years after the 2019 promise. Tesla hasn't said how many it actually builds.",
+     "urls": [
+      "https://www.cnbc.com/2026/09/24/tesla-aims-to-scale-semi-truck-production-with-nevada-factory-opening.html"
+     ]
+    },
+    {
+     "status": "live",
+     "name": "Grid batteries (Megapack)",
+     "text": "Record 46.7 GWh installed in 2025 (+48%). A Houston factory is being added. Tesla expects thinner margins in 2026.",
+     "urls": [
+      "https://www.energy-storage.news/tesla-energy-storage-deployments-jumped-in-crucial-ai-transformation-year-company-expects-margin-compression-in-2026/"
+     ]
+    },
+    {
+     "status": "live",
+     "name": "Robotaxi network",
+     "text": "In 2019 he promised \"1M robotaxis in 2020\". Today: driverless rides in about 8 US cities, all in Texas and Florida, with small fleets. San Francisco still has a safety driver. Tesla has now applied to test with no one at the wheel in California (DMV confirmed, mid-Dec); approval usually takes months. After the 15 Dec Cybercab crash, the app blocked rides in Round Rock and Pflugerville.",
+     "urls": [
+      "https://robotaxitracker.com/news/tesla-robotaxi-expands-miami-to-miami-beach",
+      "https://teslanorth.com/2026/12/16/tesla-california-driverless-testing-permit/"
+     ]
+    },
+    {
+     "status": "live",
+     "name": "Cybercab (no steering wheel)",
+     "text": "Production started Apr 2026 (a \"very slow\" ramp, Musk said). Rides in Austin (3 Sep), Dallas (Nov) and Miami (10 Dec, $5 a ride). Since Nov, invited buyers can order one for $29,990 plus a required $299 a month autonomy fee; Musk says that fee is too high. On 15 Dec an empty Cybercab hit a roadside barrier in Round Rock, Texas (no one hurt); NHTSA asked Tesla for details.",
+     "urls": [
+      "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
+      "https://www.forbes.com/sites/jonmarkman/2026/11/16/tesla-opens-cybercab-sales-at-29990-with-a-required-299-monthly-fee/",
+      "https://cbsaustin.com/news/local/tesla-robotaxi-app-blocks-rides-in-round-rock-and-pflugerville-after-cybercab-crash"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "AI5 chip (Dojo replaced)",
+     "text": "The Dojo supercomputer team was shut down in 2025. The AI5 chip design is finished and in trial production at Samsung (TSMC also makes a version). Volume production is expected around mid-2027.",
+     "urls": [
+      "https://www.tomshardware.com/tech-industry/semiconductors/musk-confirms-tesla-ai5-and-ai6-will-be-made-at-samsung-and-tsmc"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "Master Plan 4 + $1T pay goals",
+     "text": "Shareholders approved the plan on 6 Nov 2025 (about 75% voted yes). The goals run to about 2035: 1M robotaxis, 1M Optimus robots, 10M FSD subscriptions and an $8.5T company value.",
+     "urls": [
+      "https://www.cnbc.com/2025/11/06/tesla-shareholders-musk-pay.html"
+     ]
+    },
+    {
+     "status": "delayed",
+     "name": "Self-driving on owners' cars (unsupervised FSD)",
+     "text": "In 2016 he promised a self-driving coast-to-coast trip by end-2017. Now reported for about Q2 2027, and only inside Robotaxi zones. FSD subscriptions: 1.74M (+67% in a year). In Europe, EU countries backed the supervised version on 15 Dec (none against); formal EU approval is expected in January.",
+     "urls": [
+      "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/",
+      "https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/"
+     ]
+    },
+    {
+     "status": "delayed",
+     "name": "Optimus humanoid robot",
+     "text": "Early production in Fremont. The V3 design has not been formally shown. Sales to outside customers are now around end-2027.",
+     "urls": [
+      "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm"
+     ]
+    },
+    {
+     "status": "delayed",
+     "name": "Roadster (2nd generation)",
+     "text": "Shown again on 15 Oct 2026. No price yet. Production is planned for 2028 (it was first promised for 2020).",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Tesla_Roadster_(second_generation)"
+     ]
+    },
+    {
+     "status": "abandoned",
+     "name": "$25k \"Model 2\" car",
+     "text": "Dropped for the Cybercab and cheaper \"Standard\" versions of the Model 3 and Model Y (Oct 2025).",
+     "urls": []
+    },
+    {
+     "status": "abandoned",
+     "name": "Tesla–SpaceX merger",
+     "text": "New on the list. Both boards set up special committees to study combining the two companies. Talks ended 7 Dec 2026: SEC filings say they could not agree on price and terms. Tesla shares fell on the news.",
+     "urls": [
+      "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SpaceX",
+   "count": 14,
+   "intro": "Goal: \"make life multi-planetary\". Reusable rockets made launches cheaper, and Starlink's income pays for Starship. In Feb 2026 he switched to the Moon first, with Mars in about 5 to 7 years. 2025 revenue was $18.7B, with a $4.9B loss after absorbing xAI.",
+   "plans": [
+    {
+     "status": "achieved",
+     "name": "Reusable rockets",
+     "text": "First landing in Dec 2015. One booster has now flown a record 37 times. 165 Falcon 9 launches in 2025, all successful.",
+     "urls": [
+      "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-record-37th-booster-flight-100-falcon-9-launches"
+     ]
+    },
+    {
+     "status": "achieved",
+     "name": "Astronauts on Dragon",
+     "text": "First crew flown May 2020. Dragon is now NASA's main ride to the space station.",
+     "urls": []
+    },
+    {
+     "status": "achieved",
+     "name": "SpaceX IPO",
+     "text": "12 Jun 2026 on Nasdaq (ticker SPCX). It raised $75B at $135 a share, the largest IPO ever. The shares rose 19% on day one.",
+     "urls": [
+      "https://www.renaissancecapital.com/IPO-Center/News/119775/SpaceX-prices-record-setting-$75-billion-IPO-at-$135-as-expected"
+     ]
+    },
+    {
+     "status": "live",
+     "name": "Starlink internet",
+     "text": "13.6M customers on 30 Sep 2026, up 1.6M in a quarter. About 11,100 satellites; 160 to 174 countries depending on the source. On 18 Dec SpaceX asked senators to cancel the $42.45B BEAD rural internet program. On 23 Dec it confirmed it has limited Starlink in Ukraine since mid-Oct over unauthorized drone use.",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Starlink",
+      "https://qz.com/spacex-cancel-bead-rural-broadband-starlink-122126",
+      "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+     ]
+    },
+    {
+     "status": "live",
+     "name": "SpaceX shares for every US child",
+     "text": "One share from SpaceX plus one from Musk for each claimed \"Trump Account\". On 21 Dec the Treasury said 2 shares (about $300) had landed in 9.2 million accounts. Children born by 31 Dec 2026 still qualify if the account is claimed by Dec 2028; Musk says new accounts will get shares every month. The whole pledge is valued around $20B. Critics say it dilutes other shareholders.",
+     "urls": [
+      "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+      "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "Starship, fully reusable",
+     "text": "The larger V3 version first flew 22 May. On Flight 15 (13 Nov) the ship was caught but the booster was lost. Flight 16 did both: the tower caught the booster on 21 Dec and the ship about 22.5 hours later on 22 Dec. It is the first time both stages of an orbital rocket were recovered on one flight. Musk says both will fly again; until a caught rocket actually re-flies, this stays In progress. The first Florida booster (B24) was placed on Pad 39A at Kennedy on 17 Dec for ground tests.",
+     "urls": [
+      "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase",
+      "https://www.cbsnews.com/texas/news/spacex-starship-test-flight-redo-12-22-2026/",
+      "https://nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "Starlink Mobile (its own phone network)",
+     "text": "Its purchase of radio spectrum from EchoStar (about $17B) still awaits approval. Service is targeted for 2027.",
+     "urls": [
+      "https://satnews.com/2026/12/14/spacex-outlines-multi-band-starlink-mobile-strategy-to-compete-with-major-u-s-wireless-carriers/"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "A self-growing city on the Moon",
+     "text": "Announced Feb 2026 as the new first goal. Mars is to follow \"in parallel\".",
+     "urls": [
+      "https://en.wikipedia.org/wiki/SpaceX_Mars_colonization_program"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "AI data centres in orbit (\"Starmind\")",
+     "text": "In late Nov the FCC (the US telecom regulator) approved up to 1M satellites. First launches are planned for 2027. SpaceX's own filing warns the project may not make money.",
+     "urls": [
+      "https://www.cnn.com/2026/11/26/business/spacex-satellites-space-data-centers-intl"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "\"Terafab\" chip mega-factory",
+     "text": "Announced Jun 2026 to make the chips for the space data centres. Reports disagree on its size, cost and location.",
+     "urls": [
+      "https://www.kbtx.com/2026/06/10/spacex-reveals-plans-orbital-data-centers-terafab-ahead-historic-ipo/"
+     ]
+    },
+    {
+     "status": "delayed",
+     "name": "Refuelling in orbit",
+     "text": "Planned for 2025, then 2026, and still not shown. Starship can't reach the Moon or Mars without it.",
+     "urls": [
+      "https://en.wikipedia.org/wiki/Starship_HLS"
+     ]
+    },
+    {
+     "status": "delayed",
+     "name": "NASA Moon landing (Starship HLS)",
+     "text": "Originally 2024. NASA moved the landing to Artemis IV in 2028; Artemis III is now a 2027 test in Earth orbit.",
+     "urls": [
+      "https://www.universetoday.com/articles/nasa-updates-artemis-program-adding-a-mission-and-delaying-lunar-landing"
+     ]
+    },
+    {
+     "status": "delayed",
+     "name": "Humans on Mars / Mars city",
+     "text": "In 2017 he promised cargo ships by 2022 and people by 2024. In Feb 2026 he said \"5 to 7 years\".",
+     "urls": []
+    },
+    {
+     "status": "abandoned",
+     "name": "Uncrewed Starships to Mars in 2026",
+     "text": "Musk gave it about 50% odds. The late-2026 launch window passed with no launch. The next window is 2028 to 2029.",
+     "urls": []
+    }
+   ]
+  },
+  {
+   "name": "xAI & X",
+   "count": 6,
+   "intro": "\"Understand the universe\" plus the \"everything app\". He co-founded OpenAI in 2015, bought Twitter in 2022 and started xAI in 2023. Since Feb 2026, Grok, X and the rockets have all been one company: SpaceX.",
+   "plans": [
+    {
+     "status": "achieved",
+     "name": "Colossus AI supercomputers",
+     "text": "Musk said Colossus 2 in Memphis was running in Jan 2026, with an upgrade to 1.5 GW planned. In Oct, SpaceX lined up about $40B of debt (with Apollo) to buy more GPUs, arriving in the first half of 2027.",
+     "urls": [
+      "https://elonexplained.com/spacex/colossus-2/",
+      "https://www.cnbc.com/2026/10/26/spacex-closes-40-billion-debt-deal-for-ai-chips-elon-musk-.html"
+     ]
+    },
+    {
+     "status": "achieved",
+     "name": "Twitter to X to xAI to SpaceX",
+     "text": "He bought Twitter for $44B in 2022 and renamed it X. xAI took over X (2025), then SpaceX took over xAI (Feb 2026, $1.25T combined).",
+     "urls": [
+      "https://www.cnbc.com/2026/02/02/elon-musk-spacex-xai-ipo.html"
+     ]
+    },
+    {
+     "status": "live",
+     "name": "Grok AI",
+     "text": "Grok 4.7 (Sept 2026) is the current public model. Grok runs inside Tesla cars and, since 10 Dec, on Apple Watch. The New York Times sued over copyright on 7 Dec, asking for Grok models trained on its articles to be destroyed.",
+     "urls": [
+      "https://www.taskade.com/blog/xai-grok-history",
+      "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"
+     ]
+    },
+    {
+     "status": "live",
+     "name": "X Money (\"everything app\")",
+     "text": "Launched 27 Jul 2026, invite-only for US Premium users, with an X Visa debit card.",
+     "urls": [
+      "https://engadget.com/2224633/x-money-begins-limited-us-rollout"
+     ]
+    },
+    {
+     "status": "delayed",
+     "name": "Grok 5 (\"AGI\" claims)",
+     "text": "Promised for Q1 2026 and still not released. In Aug, Musk said \"before end of 2026\".",
+     "urls": []
+    },
+    {
+     "status": "abandoned",
+     "name": "Lawsuit against OpenAI",
+     "text": "Lost on 18 May 2026: the jury found he filed too late. Musk says he will appeal.",
+     "urls": [
+      "https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openai/"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Neuralink",
+   "count": 3,
+   "intro": "\"AI symbiosis\". It starts by helping paralysed people control computers by thought, then aims to restore sight, and one day to link human brains with AI.",
+   "plans": [
+    {
+     "status": "live",
+     "name": "Telepathy (computer control by thought)",
+     "text": "More than 30 people implanted in early trials (company figure, 25 Nov). The same day the FDA cleared LINK, the first US pivotal trial of a brain implant: about 20 people with ALS. A pivotal trial is the last step before asking to sell the device.",
+     "urls": [
+      "https://www.digitaltrends.com/computing/fda-clears-neuralink-to-start-the-first-pivotal-us-trial-of-an-implantable-brain-computer-interface",
+      "https://singularityhub.com/2026/12/07/fda-approves-pivotal-clinical-trial-for-neuralinks-brain-computer-interface/"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "Speech and whole-brain implants",
+     "text": "A next-generation implant with 3x the capability was promised for later in 2026. No peer-reviewed data has been published yet.",
+     "urls": []
+    },
+    {
+     "status": "delayed",
+     "name": "Blindsight (sight for the blind)",
+     "text": "Musk posted \"coming soon\" on 3 Dec. No human implant is confirmed, and no trial is registered in the US.",
+     "urls": [
+      "https://neuroscientificallychallenged.com/posts/elon-musk-says-neuralinks-next-implant-could-let-people-whove-been-blind-their-whole-lives-see-again-so-far-theres-no-published-evidence-it-has-worked-in-a-single-person"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Boring Co",
+   "count": 3,
+   "intro": "\"Fix traffic by going underground.\" The 2013 Hyperloop idea was never built. What exists today is the simpler version: Teslas driving through tunnels.",
+   "plans": [
+    {
+     "status": "achieved",
+     "name": "Las Vegas Loop",
+     "text": "Running at the Las Vegas Convention Center since 2021 and being extended.",
+     "urls": [
+      "https://en.wikipedia.org/wiki/The_Boring_Company"
+     ]
+    },
+    {
+     "status": "progress",
+     "name": "Nashville \"Music City Loop\"",
+     "text": "About 6,000 ft dug by mid-Nov, with a 3rd tunnel machine in place and an airport deal signed 17 Nov. The first section slipped to 2027.",
+     "urls": [
+      "https://www.bizjournals.com/nashville/news/2026/11/17/boring-company-tunnel-launch-site-update.html"
+     ]
+    },
+    {
+     "status": "abandoned",
+     "name": "Hyperloop and early city tunnels",
+     "text": "Hyperloop was never built as a passenger line. The Chicago O'Hare and LA tunnel plans were dropped.",
+     "urls": []
+    }
+   ]
+  },
+  {
+   "name": "Politics",
+   "count": 2,
+   "intro": "The costliest detour: he led DOGE in 2025, split with Trump, then spent about $400M+ on Republicans in the 2026 midterms, which went badly. In Nov he said he is \"not MAGA\".",
+   "plans": [
+    {
+     "status": "abandoned",
+     "name": "DOGE: \"cut $2 trillion\"",
+     "text": "Ended 4 Jul 2026 claiming $215B saved. The GAO (Congress's auditor) said its methods weren't transparent, and there will be no final accounting.",
+     "urls": [
+      "https://www.thefiscaltimes.com/2026/07/06/DOGE-Officially-Done",
+      "https://files.gao.gov/reports/GAO-26-108615/index.html"
+     ]
+    },
+    {
+     "status": "abandoned",
+     "name": "\"America Party\"",
+     "text": "Announced Jul 2025 but never formally set up. Instead he gave about $400–475M to Republicans for the Nov 2026 midterms, which went badly for them. On 18 Nov he said \"I'm not MAGA\" and felt \"pretty foolish\" about the spending.",
+     "urls": [
+      "https://techcrunch.com/2026/11/18/elon-musk-says-im-not-maga/",
+      "https://www.washingtonpost.com/politics/2026/11/18/elon-musk-says-he-regrets-midterm-spending/"
+     ]
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "img": "trend_tesla.png",
+   "text": "Tesla's car business peaked in 2023, which is why Musk now talks mostly about robotaxis and robots. Full-year 2026 numbers arrive about 2 Jan."
+  },
+  {
+   "img": "trend_spacex.png",
+   "text": "Falcon launches dipped in 2026. Dedicated Falcon 9 Starlink launches paused for nearly 8 weeks after 30 Oct, as the big V3 satellites move to Starship."
+  },
+  {
+   "img": "trend_starlink.png",
+   "text": "Starlink is the money engine: it grew 13x in under 4 years and pays for Starship."
+  },
+  {
+   "img": "trend_neuralink.png",
+   "text": "New company figure: \"more than 30\" people implanted (25 Nov), up from 21 in January. It is still a small number, but Neuralink is now moving to a pivotal trial."
+  }
+ ],
+ "connects": [
+  "<b>Starlink → SpaceX:</b> Starlink's profits pay for Starship. But Starlink also needs governments: spectrum approvals, BEAD money, military deals. Ukraine shows how war and politics can hit it.",
+  "<b>SpaceX → Starlink:</b> its rockets launch the satellites. A fully caught Starship (Flight 16) is how the big V3 satellites get up cheaply.",
+  "<b>SpaceX ↔ xAI + X:</b> one company since Feb 2026. The plan is to put AI computers in orbit (\"Starmind\"). The $40B GPU loan is for this AI side.",
+  "<b>Tesla ↔ SpaceX:</b> <i>no merger</i>; talks ended on 7 Dec. They stay linked through Musk, Grok and batteries, not through shared ownership.",
+  "<b>xAI ↔ Tesla:</b> Grok runs in Tesla cars and is planned for Optimus. Tesla sells Megapack batteries to power xAI's data centres.",
+  "<b>Tesla → Boring Co:</b> the tunnels are built for Teslas to drive through.",
+  "<b>Neuralink ↔ xAI:</b> the long-shot idea is to link human brains with AI. The pivotal trial is the first step toward selling the implant.",
+  "<b>The risk:</b> because everything is linked, one failure (a rocket, an AI setback, a Musk controversy) can hit all of them."
+ ],
+ "numbers": [
+  {
+   "value": "$154.91",
+   "text": "SPCX close on 23 Dec (+3.0%). The IPO price was $135; the 52-week high is $225.64."
+  },
+  {
+   "value": "$394.02",
+   "text": "TSLA close on 23 Dec (+0.5%)"
+  },
+  {
+   "value": "~80 mph",
+   "text": "About 130 km/h: the default speed limit SpaceX set in mid-October for Starlink dishes moving in Ukraine"
+  },
+  {
+   "value": "54 days",
+   "text": "Gap between dedicated Falcon 9 Starlink launches (30 Oct to 23 Dec)"
+  },
+  {
+   "value": "2 of 2",
+   "text": "Stages caught on Starship Flight 16 (21 and 22 Dec)"
+  },
+  {
+   "value": "9.2M",
+   "text": "Children's Trump Accounts that got 2 SpaceX shares each (Treasury, 21 Dec)"
+  },
+  {
+   "value": "13.6M",
+   "text": "Starlink customers (30 Sep 2026)"
+  },
+  {
+   "value": "30+",
+   "text": "People with a Neuralink implant (company figure, 25 Nov 2026)"
+  },
+  {
+   "value": "~$925–965B",
+   "text": "Musk's net worth (Bloomberg and Forbes, 19 Dec)"
+  }
+ ],
+ "watch": [
+  {
+   "when": "ANY DAY",
+   "text": "Whether the delayed Falcon 9 Starlink launch flew, and how many more follow."
+  },
+  {
+   "when": "BY ~27 DEC",
+   "text": "Grok 4.8. Musk said on 18 Dec it would ship \"next week\"; it has slipped before."
+  },
+  {
+   "when": "NEXT FEW WEEKS",
+   "text": "Starship: heat-shield condition, a re-flight date for the caught stages, Flight 17, and the first Florida tests."
+  },
+  {
+   "when": "~2 JAN 2027",
+   "text": "Tesla's full-year 2026 deliveries. So far: 1.32M after 9 months, against 1.64M in all of 2025."
+  },
+  {
+   "when": "4 JAN 2027",
+   "text": "Deadline for the US Commerce Department to answer senators about Starlink's BEAD deals."
+  },
+  {
+   "when": "JAN 2027",
+   "text": "New Congress: committee hearings on Starlink in Ukraine and Iran are possible. Also the EU's formal approval of supervised FSD."
+  },
+  {
+   "when": "LATE JAN 2027",
+   "text": "Tesla Q4 results: watch Optimus V3, self-driving on owners' cars, and new Cybercab cities."
+  }
+ ],
+ "caution": [
+  {
+   "title": "Nvidia chip orders",
+   "text": "Secondary reports cite a New York Times story saying SpaceX has about $250B of Nvidia chips on order. Neither company has confirmed it, and this tracker could not read the original."
+  },
+  {
+   "title": "Analyst targets",
+   "text": "One outlet says Stifel raised its SPCX target to $225 from $190 and Morgan Stanley kept $300. Not confirmed elsewhere."
+  },
+  {
+   "title": "\"100 Tbps per Starship flight\"",
+   "text": "Musk posted (22 Dec) that each Starship flight could add about 100 terabits of Starlink capacity by 2028. This is his projection."
+  },
+  {
+   "title": "Florida Starship launch date",
+   "text": "One report mentions a first Florida Starship launch around January 2027. SpaceX hasn't announced a date."
+  },
+  {
+   "title": "Robotaxi city count",
+   "text": "Counts differ: Robotaxi Tracker says about 8; a fan site lists 6 driverless cities (Austin, Dallas, Houston, Miami, Orlando, Tampa). Tesla gives no official count."
+  },
+  {
+   "title": "FSD v15.1.6",
+   "text": "Fan sites say a new FSD version is rolling out to Model 3 and Y owners. Tesla hasn't published release notes."
+  },
+  {
+   "title": "Reflight claim",
+   "text": "Musk says both caught stages are \"in good shape and will be reflown\". This is his own statement; SpaceX hasn't published a post-flight report or a re-flight date."
+  },
+  {
+   "title": "Neuralink patient count",
+   "text": "Counts differ: a fan tally says 35, Fortune (22 Dec) says about 26, and Neuralink itself says \"more than 30\" (25 Nov)."
+  },
+  {
+   "title": "Child-share count",
+   "text": "SpaceX says 9.2 million accounts; Spectrum News reports about 10 million claimed. Musk's \"every month\" promise for new accounts has no published schedule."
+  },
+  {
+   "title": "Grok 4.8",
+   "text": "Secondary reports say Musk posted on 18 Dec that Grok 4.8 ships \"next week\" and 4.9 in January. His earlier dates for it slipped, and xAI's developer notes still list Grok 4.7."
+  },
+  {
+   "title": "Iran and Starlink",
+   "text": "The Washington Post reported (28 Nov) that Iran used Starlink in attacks on US forces. SpaceX calls it \"patently false\", the Pentagon says it has no record of the report, and the Post stands by it."
+  },
+  {
+   "title": "Optimus output",
+   "text": "\"Several hundred a week\" comes from a second-hand report. Tesla has published no numbers. A claim that \"mass production began Jan 2026\" was a hoax."
+  },
+  {
+   "title": "Blindsight \"restored vision\"",
+   "text": "Fan sites claimed early results. Later reports (7 Dec) say no one has been implanted, and no data is published."
+  },
+  {
+   "title": "Tesla Q2 2026 deliveries (480,126)",
+   "text": "Found in only one secondary source (TNW). It is used in the 2026 Tesla bar."
+  },
+  {
+   "title": "Orbital AI \"1 GW by end-2026\"",
+   "text": "SpaceX's own target. US auditors (the GAO) call the technology unproven at this scale."
+  },
+  {
+   "title": "Terafab size and cost",
+   "text": "Reports conflict: $25B to $119B, and Austin vs. Grimes County."
+  },
+  {
+   "title": "Grok 5 \"6–10 trillion parameters\"",
+   "text": "Not confirmed by xAI. The same goes for Colossus 2 \"2 GW in 122 days\"."
+  },
+  {
+   "title": "DOGE \"$215B saved\"",
+   "text": "The figure is self-reported. Some experts argue DOGE cost money overall."
+  },
+  {
+   "title": "Roadster specs",
+   "text": "\"0–60 mph in under 1 second\" is a Tesla claim, not independently tested. No price yet."
+  },
+  {
+   "title": "Midterm spending total",
+   "text": "Estimates differ: over $400M (AP), $446M (Washington Post), about $475M (New York Times), near $500M (Variety)."
+  },
+  {
+   "title": "Net worth",
+   "text": "Forbes and Bloomberg differ by tens of billions."
+  },
+  {
+   "title": "Merger premium",
+   "text": "Reports said a 10–30% premium on Tesla shares was discussed. This is not in the SEC filings."
+  },
+  {
+   "title": "\"Merger returns in 2027\"",
+   "text": "An analyst's view (Gary Black), not news."
+  },
+  {
+   "title": "Optimus cleaning Cybercabs",
+   "text": "An investor posted that it will happen by end-2027, and Musk replied only with a 💯 emoji. Tesla has published no plan."
+  },
+  {
+   "title": "Starlink \"near-gigabit\" in 2027",
+   "text": "From a Starlink executive's post (19 Dec), reported by one outlet."
+  },
+  {
+   "title": "SPCX \"Underperform, $100\"",
+   "text": "A BNP Paribas Exane rating seen only on secondary market sites."
+  },
+  {
+   "title": "Round Rock rides",
+   "text": "Some reports say rides have partly returned in Round Rock; others say they are still blocked."
+  },
+  {
+   "title": "BEAD status",
+   "text": "Reports differ on whether Starlink is leaving BEAD entirely or staying in and giving equipment for free."
+  },
+  {
+   "title": "Grok image lawsuits",
+   "text": "An aggregator says SpaceX faces at least 20 federal suits over sexual images that Grok made of real people. This has not been checked against court records."
+  },
+  {
+   "title": "xAI whistleblower suit",
+   "text": "A former engineer says he was fired after warning that Grok could help with bio-weapons. Reported by one outlet; the filing date is unclear."
+  },
+  {
+   "title": "FSD in South Korea",
+   "text": "A report says Tesla's FSD for China-made cars is under review in South Korea. Single source."
+  }
+ ],
+ "sources": [
+  {
+   "title": "SpaceX on Starlink in Ukraine (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+  },
+  {
+   "title": "SpaceX admits Ukraine limits (The Hill)",
+   "url": "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/"
+  },
+  {
+   "title": "Ukraine Starlink limits (C4ISRNet)",
+   "url": "https://www.c4isrnet.com/battlefield-tech/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/"
+  },
+  {
+   "title": "SPCX quote (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/quote/SPCX/"
+  },
+  {
+   "title": "Why SpaceX shares rose (Motley Fool)",
+   "url": "https://www.fool.com/investing/2026/12/23/why-spacex-shares-popped-higher-today/"
+  },
+  {
+   "title": "Falcon 9 launch hold (KSBY)",
+   "url": "https://www.ksby.com/news/launch-tracker/spacex-falcon-9-launch-scheduled-wednesday-from-vandenberg-space-force-base"
+  },
+  {
+   "title": "Booster 24 to Pad 39A (NASA)",
+   "url": "https://nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad"
+  },
+  {
+   "title": "Starship double catch (Space.com)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"
+  },
+  {
+   "title": "SpaceX shares reach children (NPR)",
+   "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+  },
+  {
+   "title": "Iran and Starlink report (CNBC)",
+   "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html"
+  },
+  {
+   "title": "SpaceX wants BEAD cancelled (Quartz)",
+   "url": "https://qz.com/spacex-cancel-bead-rural-broadband-starlink-122126"
+  },
+  {
+   "title": "Tesla–SpaceX merger talks end (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+  },
+  {
+   "title": "Tesla Q3 2026 10-Q (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm"
+  }
+ ],
+ "parse_warnings": []
+}
