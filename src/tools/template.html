@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Musk Master-Plan Tracker</title>
+<meta name="theme-color" content="#14101f">
+<link rel="manifest" href="{{P}}manifest.json">
+<link rel="icon" href="{{P}}icon-192.png">
+<link rel="apple-touch-icon" href="{{P}}icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<script>try{if(localStorage.getItem("musk-lang")==="zh")document.documentElement.setAttribute("data-lang","zh")}catch(e){}</script>
+<style>
+:root{--bg:#f4f5f9;--card:#fff;--ink:#15171f;--muted:#5f6675;--line:#e3e6ee;--blue:#2580e0;--accent:#6a4ce2;--nav:#fff;--soft:#eef0f6;
+--s-achieved:#0aa826;--s-live:#2580e0;--s-progress:#e09a00;--s-delayed:#e5484d;--s-abandoned:#8e939c;--hero1:#2a1d52;--hero2:#0d0b16}
+@media (prefers-color-scheme: dark){:root{--bg:#0b0d14;--card:#151925;--ink:#eef1f7;--muted:#9aa3b5;--line:#262d3d;--blue:#4ea3ff;--accent:#9b85ff;--nav:#10131c;--soft:#1c2230;--s-achieved:#34c759;--s-live:#4ea3ff;--s-progress:#f2b84b;--s-delayed:#ff6b6b;--s-abandoned:#8e939c}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",Arial,sans-serif;line-height:1.5;padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+.zh{display:none}html[data-lang="zh"] .zh{display:inline}html[data-lang="zh"] .en{display:none}
+input.tab{position:absolute;opacity:0;pointer-events:none}
+header{background:radial-gradient(120% 140% at 90% 0%,#5b2a86 0%,var(--hero1) 45%,var(--hero2) 100%);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 16px}
+.hwrap{max-width:760px;margin:0 auto}
+.htop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.brand{font-size:12px;letter-spacing:1.4px;font-weight:800;opacity:.9}
+.langsw{display:flex;background:rgba(255,255,255,.18);border-radius:20px;padding:2px;flex:0 0 auto}
+.langsw a{color:#fff;text-decoration:none;font-size:13px;font-weight:700;padding:5px 11px;border-radius:18px;opacity:.75}
+html:not([data-lang="zh"]) .langsw a[data-l="en"],html[data-lang="zh"] .langsw a[data-l="zh"]{background:#fff;color:#2a1d52;opacity:1}
+.ed{font-size:12.5px;opacity:.8;margin-top:8px}
+.hl{font-size:22px;font-weight:800;line-height:1.25;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:5px;border-radius:20px;padding:4px 10px;font-size:13px;font-weight:700;background:rgba(255,255,255,.12);color:#fff;white-space:nowrap}
+.chip i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.sbar{display:flex;height:10px;border-radius:6px;overflow:hidden;margin-top:12px;background:rgba(255,255,255,.15)}
+main{max-width:760px;margin:0 auto;padding:14px 14px 8px}
+.panel{display:none;animation:fade .2s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+#t1:checked~main #p1,#t2:checked~main #p2,#t3:checked~main #p3,#t4:checked~main #p4,#t5:checked~main #p5,#t6:checked~main #p6,#t7:checked~main #p7,#t8:checked~main #p8{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px;margin-bottom:12px}
+.label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;font-weight:700}
+h2{font-size:16px;margin:2px 0 10px}
+.body{font-size:15px}.small{font-size:13px;color:var(--muted)}
+ul.b{margin:6px 0 0;padding-left:20px}ul.b li{margin:6px 0;font-size:15px}
+.st-achieved{--s:var(--s-achieved)}.st-live{--s:var(--s-live)}.st-progress{--s:var(--s-progress)}.st-delayed{--s:var(--s-delayed)}.st-abandoned{--s:var(--s-abandoned)}
+.spill{display:inline-block;border-radius:20px;padding:2px 9px;font-size:11.5px;font-weight:800;color:#fff;background:var(--s);white-space:nowrap}
+.co{margin:18px 2px 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.co b{font-size:18px}.coint{font-size:14px;color:var(--muted);margin:0 2px 10px}
+.mini{display:flex;height:8px;border-radius:5px;overflow:hidden;margin:0 2px 10px}
+a.plan{display:block;color:inherit;text-decoration:none;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--s);border-radius:14px;padding:11px 13px;margin-bottom:8px}
+.pn{font-weight:800;font-size:15.5px;margin:4px 0 2px}
+.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;color:var(--muted)}
+.badge{display:inline-block;font-size:10.5px;font-weight:800;border-radius:6px;padding:1px 6px;margin-left:6px;background:var(--soft);color:var(--accent);vertical-align:middle}
+.badge.chg{background:var(--accent);color:#fff}
+.filters{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px;margin:0 -2px}
+.filters button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 12px;font-size:13px;font-weight:700}
+.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+a.ncard{display:block;color:inherit;text-decoration:none}
+.ntag{font-size:11px;font-weight:800;letter-spacing:.6px}
+.more{color:var(--blue);font-size:13px;font-weight:700;margin-top:6px}
+img.chart{width:100%;height:auto;display:block;border-radius:12px;background:#fff}
+.numg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.num{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.num .v{font-size:21px;font-weight:800;color:var(--accent);line-height:1.2}.num .t{font-size:13.5px;margin-top:4px}
+.tl{position:relative;padding-left:22px}.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.ev{position:relative;padding:8px 0}.ev:before{content:"";position:absolute;left:-21px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--card)}
+.ev .w{font-size:12.5px;font-weight:800;color:var(--accent)}
+.cz{border-top:1px solid var(--line);padding:11px 0}.cz:first-of-type{border-top:0;padding-top:2px}.cz b{display:block;margin-bottom:2px}
+.warn{background:#fff7e0;border-color:#f0d58a}@media (prefers-color-scheme: dark){.warn{background:#2c2410;border-color:#5a4815}}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;color:inherit;text-decoration:none}
+.row:last-child{border-bottom:0}.row.cur{background:var(--soft);border-radius:10px;padding-left:8px;padding-right:8px}
+.row .h{flex:1;min-width:0}.row .d{font-size:12.5px;color:var(--muted)}
+.dots{display:flex;gap:3px;flex:0 0 auto}.dots i{width:8px;height:8px;border-radius:50%;background:var(--s)}
+.sbtn{font-size:15px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700;text-decoration:none;display:inline-block}
+.lbtn{background:var(--blue);color:#fff;border-color:var(--blue)}
+.oldbar{display:block;background:var(--soft);color:var(--accent);border-radius:12px;padding:10px 12px;margin-bottom:12px;font-weight:700;font-size:14px;text-decoration:none}
+.modal{display:none;position:fixed;inset:0;z-index:50;background:rgba(5,8,18,.6);padding:calc(16px + env(safe-area-inset-top)) 14px 16px;overflow:auto}
+.modal:target{display:block}
+.sheet{background:var(--card);color:var(--ink);border-radius:18px;max-width:640px;margin:30px auto;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.x{float:right;text-decoration:none;font-size:22px;line-height:1;color:var(--muted);background:var(--soft);border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;margin:-4px -4px 6px 8px}
+.mt{font-size:19px;font-weight:800;margin:10px 0 8px;line-height:1.3}.mb{font-size:16px;line-height:1.65}.mb p{margin:0 0 10px}
+.mbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.hist{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.hist span{font-size:12px;border:1px solid var(--line);border-radius:8px;padding:3px 7px}
+.hist span i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:4px}
+.live{height:78px;overflow:hidden}.livechart{height:440px;border-radius:12px;overflow:hidden}
+.symsw{display:flex;gap:6px;margin-bottom:10px}.symsw button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:6px 14px;font-weight:800;font-size:14px}.symsw button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.key p{margin:6px 0;font-size:14.5px}
+.src a{display:block;padding:8px 0;border-top:1px solid var(--line);color:var(--blue);text-decoration:none;font-size:14.5px}.src a:first-of-type{border-top:0}
+</style>
+</head>
+<body>
+<input class="tab" type="radio" name="tab" id="t1" checked>
+<input class="tab" type="radio" name="tab" id="t2">
+<input class="tab" type="radio" name="tab" id="t3">
+<input class="tab" type="radio" name="tab" id="t4">
+<input class="tab" type="radio" name="tab" id="t5">
+<input class="tab" type="radio" name="tab" id="t6">
+<input class="tab" type="radio" name="tab" id="t7">
+<input class="tab" type="radio" name="tab" id="t8">
+<header><div class="hwrap">
+<div class="htop"><div class="brand"><span class="en">MUSK MASTER-PLAN TRACKER</span><span class="zh">马斯克宏图追踪</span></div><div class="langsw"><a href="#" data-l="en">EN</a><a href="#" data-l="zh">中文</a></div></div>
+<div class="ed">{{EDLABEL}}</div>
+<div class="hl">{{HEADLINE}}</div>
+<div class="chips">{{CHIPS}}</div>
+<div class="sbar">{{SBAR}}</div>
+<div class="small" style="color:#d9d2f5;margin-top:6px">{{SCORELINE}}</div>
+</div></header>
+<main>
+{{BANNER}}
+<section class="panel" id="p1">
+<div class="card" style="border-left:5px solid var(--accent)"><h2>🔄 <span class="en">What changed since yesterday</span><span class="zh">与昨天相比的变化</span></h2><ul class="b">{{CHANGED}}</ul>{{STATUSMOVES}}</div>
+<div class="card"><h2>⚡ <span class="en">In 30 seconds</span><span class="zh">30秒速览</span></h2><ul class="b">{{THIRTY}}</ul></div>
+<a class="ncard card" href="#story" style="display:block"><div class="label">📖 <span class="en">Story of the day</span><span class="zh">今日故事</span></div><div class="pn" style="font-size:18px">{{STORYTITLE}}</div><div class="small">{{STORYSUB}}</div><div class="more"><span class="en">Read the story ›</span><span class="zh">阅读全文 ›</span></div></a>
+<div class="card"><div class="label">🔴 <span class="en">Live prices (about 15 minutes delayed)</span><span class="zh">实时股价（约延迟15分钟）</span></div><div class="live" id="tvQ1"></div><div class="live" id="tvQ2"></div><div class="small"><span class="en">Live data from TradingView. SpaceX trades as SPCX since its 12 Jun 2026 IPO.</span><span class="zh">实时数据来自 TradingView。SpaceX 自2026年6月12日上市后代码为 SPCX。</span></div></div>
+<div class="card"><h2>🕒 <span class="en">Recent editions</span><span class="zh">最近几期</span></h2>{{RECENT}}<label for="t8" class="small" style="display:block;margin-top:8px;color:var(--blue);cursor:pointer"><span class="en">See all {{COUNT}} editions →</span><span class="zh">查看全部 {{COUNT}} 期 →</span></label></div>
+</section>
+
+<section class="panel" id="p2">
+<div class="card"><h2>📋 <span class="en">The master list</span><span class="zh">计划总表</span></h2><div class="small"><span class="en">Every big plan, grouped by company. Tap a plan for the full story, its sources and how its status moved.</span><span class="zh">按公司分组的所有大计划。点开可看详情、来源和状态变化。</span></div>
+<div class="filters" id="filters" style="margin-top:10px">{{FILTERS}}</div></div>
+{{PLANS}}
+</section>
+
+<section class="panel" id="p3">
+{{NEWS}}
+<div class="card src"><h2>🔗 <span class="en">Main sources</span><span class="zh">主要来源</span></h2>{{SOURCES}}</div>
+</section>
+
+<section class="panel" id="p4">
+<div class="card"><h2>🕹️ <span class="en">Live chart: drag, pinch or scroll</span><span class="zh">实时图表：可拖动或缩放</span></h2>
+<div class="symsw"><button type="button" class="on" data-sym="NASDAQ:TSLA">TSLA</button><button type="button" data-sym="NASDAQ:SPCX">SPCX</button></div>
+<div class="livechart" id="tvChart"></div></div>
+{{CHARTS}}
+</section>
+
+<section class="panel" id="p5">
+{{ECO}}
+<div class="card key"><h2>⚖️ <span class="en">How status is judged</span><span class="zh">状态如何判定</span></h2>{{KEY}}</div>
+</section>
+
+<section class="panel" id="p6">
+<div class="card"><h2>🔢 <span class="en">Numbers to know</span><span class="zh">关键数字</span></h2><div class="numg">{{NUMBERS}}</div></div>
+<div class="card tl"><h2 style="margin-left:-22px">👀 <span class="en">What to watch (SGT)</span><span class="zh">值得关注（新加坡时间）</span></h2>{{WATCH}}</div>
+</section>
+
+<section class="panel" id="p7">
+<div class="card warn"><h2>⚠️ <span class="en">Protection zone</span><span class="zh">保护区</span></h2><div class="small" style="margin-bottom:8px"><span class="en">Unconfirmed, disputed or single-source. Read with caution. Not counted in the scores.</span><span class="zh">未经证实、有争议或只有单一来源，请谨慎阅读。不计入评分。</span></div>{{CAUTION}}</div>
+</section>
+
+<section class="panel" id="p8">
+<div class="card"><h2>📅 <span class="en">Pick a date</span><span class="zh">选择日期</span></h2>
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><input type="date" id="pickDate" style="font-size:16px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"><button type="button" class="sbtn" id="pickGo"><span class="en">Open</span><span class="zh">打开</span></button></div>
+<div class="small" id="pickMsg" style="margin-top:8px"><span class="en">Choose a day, then Open.</span><span class="zh">选好日期后点“打开”。</span></div></div>
+<div class="card"><h2><span class="en">All editions ({{COUNT}})</span><span class="zh">全部各期（{{COUNT}}）</span></h2>{{ARCHIVE}}<div class="small" style="margin-top:8px"><span class="en">The coloured dots show how many plans were in each status that day.</span><span class="zh">彩色圆点表示当天各状态的计划数量。</span></div></div>
+</section>
+<div class="small" style="text-align:center;margin:14px 0 6px"><span class="en">From your Musk Master-Plan Tracker email · updated {{BUILT}} MYT</span><span class="zh">来自你的马斯克宏图追踪邮件 · 更新于 {{BUILT}}（马来西亚时间）</span><br><span class="en">Status calls are the tracker's own judgment from the cited evidence. Not investment advice.</span><span class="zh">状态判断是追踪报告根据引用证据作出的，不构成投资建议。</span></div>
+</main>
+{{MODALS}}
+<style>
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--nav);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:10}
+nav label{flex:1;min-width:0;text-align:center;color:var(--muted);cursor:pointer;padding:4px 0;border-radius:12px;user-select:none}
+nav label span.ic{display:block;font-size:20px;line-height:1.2}
+nav label .en,nav label .zh{display:block;font-size:10.5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-lang="zh"] nav label .en,html:not([data-lang="zh"]) nav label .zh{display:none}
+#t1:checked~nav label[for=t1],#t2:checked~nav label[for=t2],#t3:checked~nav label[for=t3],#t4:checked~nav label[for=t4],#t5:checked~nav label[for=t5],#t6:checked~nav label[for=t6],#t7:checked~nav label[for=t7],#t8:checked~nav label[for=t8]{color:var(--accent);font-weight:700;background:var(--soft)}
+</style>
+<nav>
+<label for="t1"><span class="ic">🏠</span><span class="en">Today</span><span class="zh">今日</span></label>
+<label for="t2"><span class="ic">📋</span><span class="en">Plans</span><span class="zh">计划</span></label>
+<label for="t3"><span class="ic">📰</span><span class="en">News</span><span class="zh">新闻</span></label>
+<label for="t4"><span class="ic">📈</span><span class="en">Charts</span><span class="zh">图表</span></label>
+<label for="t5"><span class="ic">🔗</span><span class="en">Links</span><span class="zh">关联</span></label>
+<label for="t6"><span class="ic">👀</span><span class="en">Watch</span><span class="zh">关注</span></label>
+<label for="t7"><span class="ic">⚠️</span><span class="en">Caution</span><span class="zh">存疑</span></label>
+<label for="t8"><span class="ic">📅</span><span class="en">History</span><span class="zh">历史</span></label>
+</nav>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('{{P}}sw.js').catch(function(){});}
+document.querySelectorAll('nav label').forEach(function(l){l.addEventListener('click',function(){window.scrollTo(0,0);});});
+document.querySelectorAll('.langsw a').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var l=a.getAttribute('data-l');if(l==='zh'){document.documentElement.setAttribute('data-lang','zh')}else{document.documentElement.removeAttribute('data-lang')}try{localStorage.setItem('musk-lang',l)}catch(e){}});});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&document.querySelector('.modal:target')){location.hash='_';}});
+document.querySelectorAll('.modal').forEach(function(m){m.addEventListener('click',function(ev){if(ev.target===m){location.hash='_';}});});
+/* status filter on the Plans tab */
+(function(){var bs=document.querySelectorAll('#filters button');bs.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;bs.forEach(function(x){x.classList.toggle('on',x===b)});
+document.querySelectorAll('a.plan').forEach(function(p){p.style.display=(f==='all'||p.dataset.s===f)?'':'none'});
+document.querySelectorAll('.cosec').forEach(function(c){var any=[].some.call(c.querySelectorAll('a.plan'),function(p){return p.style.display!=='none'});c.style.display=any?'':'none'});});});})();
+/* date picker */
+(function(){var cur="{{CUR_ID}}",list=[],dIn=document.getElementById('pickDate'),msg=document.getElementById('pickMsg');dIn.value=cur;
+fetch('{{P}}editions.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){list=j;if(list.length){dIn.min=list[list.length-1].date;dIn.max=list[0].date;}}).catch(function(){});
+document.getElementById('pickGo').addEventListener('click',function(){var hit=list.find(function(x){return x.id===dIn.value});
+if(hit){location.href=(hit.id===(list[0]||{}).id)?'{{P}}index.html':'{{P}}archive/'+hit.id+'.html';return;}
+var rng=list.length?list[list.length-1].date+' – '+list[0].date:'';msg.innerHTML='<span class="en">No edition saved for that day. Saved days: '+rng+'.</span><span class="zh">当天没有保存的一期。已保存：'+rng+'。</span>';});})();
+/* Keep the tab bar clear of anything that floats over it (yc's rule). */
+(function(){var nav=document.querySelector('nav');if(!nav)return;
+function fix(){nav.style.paddingBottom='';var lift=0;
+nav.querySelectorAll('label,button,a').forEach(function(l){var b=l.getBoundingClientRect();
+[[b.left+b.width/2,b.top+b.height/2],[b.left+6,b.top+6],[b.right-6,b.top+6]].forEach(function(pt){
+var el=document.elementFromPoint(pt[0],pt[1]);
+if(el&&!nav.contains(el)&&el!==document.body&&el!==document.documentElement){var o=el.getBoundingClientRect();
+if(o.height<window.innerHeight*0.5){lift=Math.max(lift,window.innerHeight-o.top+8);}}});});
+lift=Math.min(lift,180);if(lift){nav.style.paddingBottom='calc('+lift+'px + env(safe-area-inset-bottom))';}document.body.style.paddingBottom=(nav.offsetHeight+12)+'px';}
+window.addEventListener('load',fix);window.addEventListener('resize',fix);
+[600,1500,3000,6000].forEach(function(t){setTimeout(fix,t);});
+new MutationObserver(function(){setTimeout(fix,300);}).observe(document.body,{childList:true});})();
+/* TradingView live widgets */
+(function(){
+function zh(){return document.documentElement.getAttribute('data-lang')==='zh'}
+function dark(){return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches}
+function tv(id,file,cfg){var box=document.getElementById(id);if(!box)return;box.innerHTML='';
+ var w=document.createElement('div');w.className='tradingview-widget-container';w.style.height='100%';
+ var inner=document.createElement('div');inner.className='tradingview-widget-container__widget';inner.style.height='100%';w.appendChild(inner);
+ var sc=document.createElement('script');sc.src='https://s3.tradingview.com/external-embedding/'+file;sc.async=true;sc.text=JSON.stringify(cfg);w.appendChild(sc);box.appendChild(w);}
+function q(id,sym){tv(id,'embed-widget-single-quote.js',{symbol:sym,width:'100%',isTransparent:true,colorTheme:dark()?'dark':'light',locale:zh()?'zh_CN':'en'});}
+q('tvQ1','NASDAQ:TSLA');q('tvQ2','NASDAQ:SPCX');
+var sym='NASDAQ:TSLA',done=false;
+function chart(){done=true;tv('tvChart','embed-widget-advanced-chart.js',{autosize:true,symbol:sym,interval:'D',range:'6M',timezone:'Asia/Kuala_Lumpur',theme:dark()?'dark':'light',style:'1',locale:zh()?'zh_CN':'en',allow_symbol_change:false,hide_side_toolbar:true,withdateranges:true,save_image:false,calendar:false,support_host:'https://www.tradingview.com'});}
+var t4=document.getElementById('t4');if(t4){if(t4.checked)chart();t4.addEventListener('change',function(){if(!done)chart();});}
+document.querySelectorAll('.symsw button').forEach(function(b){b.addEventListener('click',function(){sym=b.dataset.sym;document.querySelectorAll('.symsw button').forEach(function(x){x.classList.toggle('on',x===b)});chart();});});
+})();
+</script>
+</body>
+</html>
